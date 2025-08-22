@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<beans 
+    xmlns="http://www.springframework.org/schema/beans" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xmlns:p="http://www.springframework.org/schema/p" 
+    xsi:schemaLocation="http://www.springframework.org/schema/beans  
+     http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
+    
+    
+
+<!-- Using ByName -->
+
+<!--    <bean class="Com.spring_04_Projects._05_Spri_beginanno_pr.University" id="univ" autowire="byName">
+</bean> 
+
+<bean class="Com.spring_04_Projects._05_Spri_beginanno_pr.Professor" id="prof1">
+	<property name="prId" value="10"/>
+	<property name="prName" value="Sumit"/>
+	<property name="prSub" value="Math"/>
+</bean>    
+
+<bean class="Com.spring_04_Projects._05_Spri_beginanno_pr.Professor" id="profesr">
+	<property name="prId" value="11"/>
+	<property name="prName" value="Sohan"/>
+	<property name="prSub" value="Physics"/>
+</bean>  
+
+<bean class="Com.spring_04_Projects._05_Spri_beginanno_pr.Professor" id="prof3">
+	<property name="prId" value="12"/>
+	<property name="prName" value="Korim"/>
+	<property name="prSub" value="Chemistry"/>
+</bean>   -->
+
+
+
+<!-- Using ByType 
+
+<bean class="Com.spring_04_Projects._05_Spri_beginanno_pr.University" id="univ" autowire="byType">
+</bean> 
+
+<bean class="Com.spring_04_Projects._05_Spri_beginanno_pr.Professor" id="prof1">
+	<property name="prId" value="10"/>
+	<property name="prName" value="Sumit"/>
+	<property name="prSub" value="Math"/>
+</bean>   -->
+
+
+
+
+<!-- Using constructor -->
+
+<bean class="Com.spring_04_Projects._05_Spri_beginanno_pr.University" id="univ" autowire="constructor">
+</bean> 
+
+<bean class="Com.spring_04_Projects._05_Spri_beginanno_pr.Professor" id="prof1">
+	<property name="prId" value="10"/>
+	<property name="prName" value="Sumit"/>
+	<property name="prSub" value="Math"/>
+</bean>  
+     
+</beans>
